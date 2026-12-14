@@ -7,7 +7,7 @@
     "version": [
       1,
       0,
-      3
+      4
     ],
     "min_engine_version": [
       1,
@@ -21,7 +21,7 @@
       "version": [
         1,
         0,
-        0
+        4
       ],
       "uuid": "e2cb2cf0-8b02-41a7-b48d-d81492650bf8",
       "type": "resources"
