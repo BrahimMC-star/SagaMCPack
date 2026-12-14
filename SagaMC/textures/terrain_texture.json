@@ -1,0 +1,85 @@
+{
+  "num_mip_levels": 4,
+  "padding": 8,
+  "resource_pack_name": "SagaMC",
+  "texture_data": {
+    "platine_block": {
+      "textures": "textures/blocks/platine_block"
+    },
+    "platine_ore": {
+      "textures": "textures/blocks/platine_ore"
+    },
+    "random_ore": {
+      "textures": "textures/blocks/random_ore"
+    },
+    "netherite_ore": {
+      "textures": "textures/blocks/netherite_ore"
+    },
+    "jasper_ore": {
+      "textures": "textures/blocks/jasper_ore"
+    },
+    "malachite_ore": {
+      "textures": "textures/blocks/malachite_ore"
+    },
+    "jasper_block": {
+      "textures": "textures/blocks/jasper_block"
+    },
+    "malachite_block": {
+      "textures": "textures/blocks/malachite_block"
+    },
+    "sagamc_spawner": {
+      "textures": "textures/blocks/mob_spawner"
+    },
+    "sagamc_glass_pane": {
+      "textures": "textures/blocks/glass"
+    },
+    "sagamc_white_stained_glass_pane": {
+      "textures": "textures/blocks/glass_white"
+    },
+    "sagamc_orange_stained_glass_pane": {
+      "textures": "textures/blocks/glass_orange"
+    },
+    "sagamc_magenta_stained_glass_pane": {
+      "textures": "textures/blocks/glass_magenta"
+    },
+    "sagamc_light_blue_stained_glass_pane": {
+      "textures": "textures/blocks/glass_light_blue"
+    },
+    "sagamc_yellow_stained_glass_pane": {
+      "textures": "textures/blocks/glass_yellow"
+    },
+    "sagamc_lime_stained_glass_pane": {
+      "textures": "textures/blocks/glass_lime"
+    },
+    "sagamc_pink_stained_glass_pane": {
+      "textures": "textures/blocks/glass_pink"
+    },
+    "sagamc_gray_stained_glass_pane": {
+      "textures": "textures/blocks/glass_gray"
+    },
+    "sagamc_light_gray_stained_glass_pane": {
+      "textures": "textures/blocks/glass_silver"
+    },
+    "sagamc_cyan_stained_glass_pane": {
+      "textures": "textures/blocks/glass_cyan"
+    },
+    "sagamc_purple_stained_glass_pane": {
+      "textures": "textures/blocks/glass_purple"
+    },
+    "sagamc_blue_stained_glass_pane": {
+      "textures": "textures/blocks/glass_blue"
+    },
+    "sagamc_brown_stained_glass_pane": {
+      "textures": "textures/blocks/glass_brown"
+    },
+    "sagamc_green_stained_glass_pane": {
+      "textures": "textures/blocks/glass_green"
+    },
+    "sagamc_red_stained_glass_pane": {
+      "textures": "textures/blocks/glass_red"
+    },
+    "sagamc_black_stained_glass_pane": {
+      "textures": "textures/blocks/glass_black"
+    }
+  }
+}

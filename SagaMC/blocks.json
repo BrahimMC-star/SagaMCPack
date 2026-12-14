@@ -1,0 +1,398 @@
+{
+  "sagamc:sagamc_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_glass_pane"
+  },
+  "sagamc:sagamc_white_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_white_stained_glass_pane"
+  },
+  "sagamc:sagamc_orange_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_orange_stained_glass_pane"
+  },
+  "sagamc:sagamc_magenta_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_magenta_stained_glass_pane"
+  },
+  "sagamc:sagamc_light_blue_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_light_blue_stained_glass_pane"
+  },
+  "sagamc:sagamc_yellow_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_yellow_stained_glass_pane"
+  },
+  "sagamc:sagamc_lime_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_lime_stained_glass_pane"
+  },
+  "sagamc:sagamc_pink_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_pink_stained_glass_pane"
+  },
+  "sagamc:sagamc_gray_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_gray_stained_glass_pane"
+  },
+  "sagamc:sagamc_light_gray_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_light_gray_stained_glass_pane"
+  },
+  "sagamc:sagamc_cyan_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_cyan_stained_glass_pane"
+  },
+  "sagamc:sagamc_purple_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_purple_stained_glass_pane"
+  },
+  "sagamc:sagamc_blue_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_blue_stained_glass_pane"
+  },
+  "sagamc:sagamc_brown_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_brown_stained_glass_pane"
+  },
+  "sagamc:sagamc_green_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_green_stained_glass_pane"
+  },
+  "sagamc:sagamc_red_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_red_stained_glass_pane"
+  },
+  "sagamc:sagamc_black_stained_glass_pane": {
+    "sound": "glass",
+    "textures": "sagamc_black_stained_glass_pane"
+  },
+  "sagamc:blaze_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:cow_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:creeper_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:pig_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:sheep_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:skeleton_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:zombie_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:pillager_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:vindicator_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:allay_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:armadillo_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:axolotl_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:bat_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:bee_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:bogged_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:breeze_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:camel_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:cat_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:cave_spider_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:chicken_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:copper_golem_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:creaking_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:dolphin_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:donkey_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:drowned_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:elder_guardian_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:enderman_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:endermite_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:evoker_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:fox_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:frog_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:glow_squid_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:goat_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:guardian_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:hoglin_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:horse_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:husk_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:iron_golem_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:llama_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:magma_cube_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:mooshroom_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:mule_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:nautilus_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:ocelot_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:panda_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:parched_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:parrot_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:piglin_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:piglin_brute_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:pigman_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:polar_bear_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:rabbit_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:ravager_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:shulker_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:silverfish_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:skeleton_horse_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:slime_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:sniffer_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:snow_golem_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:spider_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:squid_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:stray_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:strider_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:sulfur_cube_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:turtle_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:vex_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:villager_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:warden_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:witch_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:wither_skeleton_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:wolf_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:zoglin_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:zombie_horse_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:zombie_villager_spawner": {
+    "sound": "stone",
+    "textures": "sagamc_spawner"
+  },
+  "sagamc:jasper_ore": {
+    "sound": "stone",
+    "textures": "jasper_ore"
+  },
+  "sagamc:platine_ore": {
+    "sound": "stone",
+    "textures": "platine_ore"
+  },
+  "sagamc:malachite_ore": {
+    "sound": "stone",
+    "textures": "malachite_ore"
+  },
+  "sagamc:netherite_ore": {
+    "sound": "stone",
+    "textures": "netherite_ore"
+  },
+  "sagamc:jasper_block": {
+    "sound": "metal",
+    "textures": "jasper_block"
+  },
+  "sagamc:malachite_block": {
+    "sound": "iron_block",
+    "textures": "malachite_block"
+  },
+  "sagamc:platine_block": {
+    "sound": "metal",
+    "textures": "platine_block"
+  },
+  "sagamc:random_ore": {
+    "sound": "stone",
+    "textures": "random_ore"
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "resource_pack_name": "SagaMC Evolving Tools",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "evolving_pickaxe_1": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_1"
+    },
+    "evolving_pickaxe_2": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_2"
+    },
+    "evolving_pickaxe_3": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_3"
+    },
+    "evolving_pickaxe_4": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_4"
+    },
+    "evolving_pickaxe_5": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_5"
+    },
+    "evolving_pickaxe_6": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_6"
+    },
+    "evolving_pickaxe_7": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_7"
+    },
+    "evolving_pickaxe_8": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_8"
+    },
+    "evolving_pickaxe_9": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_9"
+    },
+    "evolving_pickaxe_10": {
+      "textures": "textures/items/evolving_pickaxe/evolving_pickaxe_10"
+    },
+    "evolving_sword_1": {
+      "textures": "textures/items/evolving_sword/evolving_sword_1"
+    },
+    "evolving_sword_2": {
+      "textures": "textures/items/evolving_sword/evolving_sword_2"
+    },
+    "evolving_sword_3": {
+      "textures": "textures/items/evolving_sword/evolving_sword_3"
+    },
+    "evolving_sword_4": {
+      "textures": "textures/items/evolving_sword/evolving_sword_4"
+    },
+    "evolving_sword_5": {
+      "textures": "textures/items/evolving_sword/evolving_sword_5"
+    },
+    "evolving_sword_6": {
+      "textures": "textures/items/evolving_sword/evolving_sword_6"
+    },
+    "evolving_sword_7": {
+      "textures": "textures/items/evolving_sword/evolving_sword_7"
+    },
+    "evolving_sword_8": {
+      "textures": "textures/items/evolving_sword/evolving_sword_8"
+    },
+    "evolving_sword_9": {
+      "textures": "textures/items/evolving_sword/evolving_sword_9"
+    },
+    "evolving_sword_10": {
+      "textures": "textures/items/evolving_sword/evolving_sword_10"
+    },
+    "card_sa": {
+      "textures": "textures/items/cards/card_sa"
+    },
+    "card_s2": {
+      "textures": "textures/items/cards/card_s2"
+    },
+    "card_s3": {
+      "textures": "textures/items/cards/card_s3"
+    },
+    "card_s4": {
+      "textures": "textures/items/cards/card_s4"
+    },
+    "card_s5": {
+      "textures": "textures/items/cards/card_s5"
+    },
+    "card_s6": {
+      "textures": "textures/items/cards/card_s6"
+    },
+    "card_s7": {
+      "textures": "textures/items/cards/card_s7"
+    },
+    "card_s8": {
+      "textures": "textures/items/cards/card_s8"
+    },
+    "card_s9": {
+      "textures": "textures/items/cards/card_s9"
+    },
+    "card_s10": {
+      "textures": "textures/items/cards/card_s10"
+    },
+    "card_sj": {
+      "textures": "textures/items/cards/card_sj"
+    },
+    "card_sq": {
+      "textures": "textures/items/cards/card_sq"
+    },
+    "card_sk": {
+      "textures": "textures/items/cards/card_sk"
+    },
+    "card_ha": {
+      "textures": "textures/items/cards/card_ha"
+    },
+    "card_h2": {
+      "textures": "textures/items/cards/card_h2"
+    },
+    "card_h3": {
+      "textures": "textures/items/cards/card_h3"
+    },
+    "card_h4": {
+      "textures": "textures/items/cards/card_h4"
+    },
+    "card_h5": {
+      "textures": "textures/items/cards/card_h5"
+    },
+    "card_h6": {
+      "textures": "textures/items/cards/card_h6"
+    },
+    "card_h7": {
+      "textures": "textures/items/cards/card_h7"
+    },
+    "card_h8": {
+      "textures": "textures/items/cards/card_h8"
+    },
+    "card_h9": {
+      "textures": "textures/items/cards/card_h9"
+    },
+    "card_h10": {
+      "textures": "textures/items/cards/card_h10"
+    },
+    "card_hj": {
+      "textures": "textures/items/cards/card_hj"
+    },
+    "card_hq": {
+      "textures": "textures/items/cards/card_hq"
+    },
+    "card_hk": {
+      "textures": "textures/items/cards/card_hk"
+    },
+    "card_da": {
+      "textures": "textures/items/cards/card_da"
+    },
+    "card_d2": {
+      "textures": "textures/items/cards/card_d2"
+    },
+    "card_d3": {
+      "textures": "textures/items/cards/card_d3"
+    },
+    "card_d4": {
+      "textures": "textures/items/cards/card_d4"
+    },
+    "card_d5": {
+      "textures": "textures/items/cards/card_d5"
+    },
+    "card_d6": {
+      "textures": "textures/items/cards/card_d6"
+    },
+    "card_d7": {
+      "textures": "textures/items/cards/card_d7"
+    },
+    "card_d8": {
+      "textures": "textures/items/cards/card_d8"
+    },
+    "card_d9": {
+      "textures": "textures/items/cards/card_d9"
+    },
+    "card_d10": {
+      "textures": "textures/items/cards/card_d10"
+    },
+    "card_dj": {
+      "textures": "textures/items/cards/card_dj"
+    },
+    "card_dq": {
+      "textures": "textures/items/cards/card_dq"
+    },
+    "card_dk": {
+      "textures": "textures/items/cards/card_dk"
+    },
+    "card_ca": {
+      "textures": "textures/items/cards/card_ca"
+    },
+    "card_c2": {
+      "textures": "textures/items/cards/card_c2"
+    },
+    "card_c3": {
+      "textures": "textures/items/cards/card_c3"
+    },
+    "card_c4": {
+      "textures": "textures/items/cards/card_c4"
+    },
+    "card_c5": {
+      "textures": "textures/items/cards/card_c5"
+    },
+    "card_c6": {
+      "textures": "textures/items/cards/card_c6"
+    },
+    "card_c7": {
+      "textures": "textures/items/cards/card_c7"
+    },
+    "card_c8": {
+      "textures": "textures/items/cards/card_c8"
+    },
+    "card_c9": {
+      "textures": "textures/items/cards/card_c9"
+    },
+    "card_c10": {
+      "textures": "textures/items/cards/card_c10"
+    },
+    "card_cj": {
+      "textures": "textures/items/cards/card_cj"
+    },
+    "card_cq": {
+      "textures": "textures/items/cards/card_cq"
+    },
+    "card_ck": {
+      "textures": "textures/items/cards/card_ck"
+    },
+    "card_back": {
+      "textures": "textures/items/cards/card_back"
+    },
+    "pet_breeze": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_breeze"
+    },
+    "cancel": {
+      "textures": "textures/items/cancel"
+    },
+    "pet_axolotl": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_axolotl"
+    },
+    "pet_wolf": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_wolf"
+    },
+    "pet_evoker": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_evoker"
+    },
+    "pet_witch": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_witch"
+    },
+    "pet_sniffer": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_sniffer"
+    },
+    "pet_silverfish": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_silverfish"
+    },
+    "pet_egg_legendary": {
+      "textures": "textures/items/pets/pet_egg_legendary"
+    },
+    "pet_villager": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_villager"
+    },
+    "pet_warden": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_warden"
+    },
+    "pet_fox": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_fox"
+    },
+    "pet_egg_mythic": {
+      "textures": "textures/items/pets/pet_egg_mythic"
+    },
+    "pet_magma_cube": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_magma_cube"
+    },
+    "pet_cave_spider": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_cave_spider"
+    },
+    "pet_egg_epic": {
+      "textures": "textures/items/pets/pet_egg_epic"
+    },
+    "pet_allay": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_allay"
+    },
+    "pet_piglin_brute": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_piglin_brute"
+    },
+    "pet_vex": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_vex"
+    },
+    "pet_pig": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_pig"
+    },
+    "pet_panda": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_panda"
+    },
+    "pet_creaking": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_creaking"
+    },
+    "pet_wither_skeleton": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_wither_skeleton"
+    },
+    "pet_copper_golem": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_copper_golem"
+    },
+    "pet_egg_rare": {
+      "textures": "textures/items/pets/pet_egg_rare"
+    },
+    "pet_egg_common": {
+      "textures": "textures/items/pets/pet_egg_common"
+    },
+    "pet_hoglin": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_hoglin"
+    },
+    "pet_glow_squid": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_glow_squid"
+    },
+    "pet_parrot": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_parrot"
+    },
+    "pet_sheep": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_sheep"
+    },
+    "pet_goat": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_goat"
+    },
+    "pet_shulker": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_shulker"
+    },
+    "pet_iron_golem": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_iron_golem"
+    },
+    "pet_camel": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_camel"
+    },
+    "pet_llama": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_llama"
+    },
+    "pet_bat": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_bat"
+    },
+    "pet_elder_guardian": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_elder_guardian"
+    },
+    "pet_squid": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_squid"
+    },
+    "pet_horse": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_horse"
+    },
+    "pet_frog": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_frog"
+    },
+    "pet_ravager": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_ravager"
+    },
+    "pet_dolphin": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_dolphin"
+    },
+    "pet_bee": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_bee"
+    },
+    "pet_ocelot": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_ocelot"
+    },
+    "pet_armadillo": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_armadillo"
+    },
+    "pet_slime": {
+      "textures": "textures/items/spawn_eggs/spawn_egg_slime"
+    },
+    "ancient_rubis_sword": {
+      "textures": "textures/items/ancient_rubis_sword"
+    },
+    "box_key_boutique": {
+      "textures": "textures/items/box_key_boutique"
+    },
+    "box_key_commune": {
+      "textures": "textures/items/box_key_commune"
+    },
+    "box_key_epic": {
+      "textures": "textures/items/box_key_epic"
+    },
+    "box_key_legendary": {
+      "textures": "textures/items/box_key_legendary"
+    },
+    "box_key_quetes": {
+      "textures": "textures/items/box_key_quetes"
+    },
+    "box_key_rare": {
+      "textures": "textures/items/box_key_rare"
+    },
+    "check": {
+      "textures": "textures/items/check"
+    },
+    "fertilizer": {
+      "textures": "textures/items/fertilizer"
+    },
+    "gift_bundle": {
+      "textures": "textures/items/gift_bundle"
+    },
+    "jasper": {
+      "textures": "textures/items/jasper"
+    },
+    "jasper_apple": {
+      "textures": "textures/items/jasper_apple"
+    },
+    "platine_seeds": {
+      "textures": "textures/items/platine_seeds"
+    },
+    "jasper_sword": {
+      "textures": "textures/items/jasper_sword"
+    },
+    "platine_wheat": {
+      "textures": "textures/items/platine_wheat"
+    },
+    "malachite_ingot": {
+      "textures": "textures/items/malachite_ingot"
+    },
+    "malachite_nugget": {
+      "textures": "textures/items/malachite_nugget"
+    },
+    "malachite_sword": {
+      "textures": "textures/items/malachite_sword"
+    },
+    "planter": {
+      "textures": "textures/items/planter"
+    },
+    "platine_alloy": {
+      "textures": "textures/items/platine_alloy"
+    },
+    "platine_battle_axe": {
+      "textures": "textures/items/platine_battle_axe"
+    },
+    "platine_fragment": {
+      "textures": "textures/items/platine_fragment"
+    },
+    "platine_plate": {
+      "textures": "textures/items/platine_plate"
+    },
+    "platine_powder": {
+      "textures": "textures/items/platine_powder"
+    },
+    "pumpkin_dagger": {
+      "textures": "textures/items/pumpkin_dagger"
+    },
+    "jasper_helmet": {
+      "textures": "textures/items/jasper_helmet"
+    },
+    "platine_helmet": {
+      "textures": "textures/items/platine_helmet"
+    },
+    "malachite_helmet": {
+      "textures": "textures/items/malachite_helmet"
+    },
+    "jasper_chestplate": {
+      "textures": "textures/items/jasper_chestplate"
+    },
+    "platine_chestplate": {
+      "textures": "textures/items/platine_chestplate"
+    },
+    "malachite_chestplate": {
+      "textures": "textures/items/malachite_chestplate"
+    },
+    "jasper_leggings": {
+      "textures": "textures/items/jasper_leggings"
+    },
+    "platine_leggings": {
+      "textures": "textures/items/platine_leggings"
+    },
+    "malachite_leggings": {
+      "textures": "textures/items/malachite_leggings"
+    },
+    "jasper_boots": {
+      "textures": "textures/items/jasper_boots"
+    },
+    "platine_boots": {
+      "textures": "textures/items/platine_boots"
+    },
+    "malachite_boots": {
+      "textures": "textures/items/malachite_boots"
+    },
+    "fake_pearl": {
+      "textures": "textures/items/ender_pearl"
+    },
+    "farm_helmet": {
+      "textures": "textures/items/farm_helmet"
+    },
+    "farm_chestplate": {
+      "textures": "textures/items/farm_chestplate"
+    },
+    "farm_leggings": {
+      "textures": "textures/items/farm_leggings"
+    },
+    "farm_boots": {
+      "textures": "textures/items/farm_boots"
+    }
+  }
+}

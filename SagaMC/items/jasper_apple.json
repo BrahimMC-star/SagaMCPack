@@ -1,0 +1,11 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:item": {
+		"description": {
+			"identifier": "sagamc:jasper_apple"
+		},
+		"components": {
+			"minecraft:icon": "jasper_apple"
+		}
+	}
+}
