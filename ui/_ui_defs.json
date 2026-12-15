@@ -1,11 +1,6 @@
 {
   "ui_defs": [
     "ui/scoreboards.json",
-    "ui/casino_common.json",
-    "ui/mines_screen.json",
-    "ui/blackjack_screen.json",
-    "ui/coinflip_screen.json",
-    "ui/sky_menu.json",
-    "ui/saga_casino.json"
+    "ui/sky_menu.json"
   ]
 }
